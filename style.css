@@ -1,0 +1,33 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding-block: 20px;
+   
+}
+form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    box-shadow: 4px 4px 8px  black;
+    padding-inline: 20px;
+    padding-block: 10px
+}
+form input{
+    outline: none;
+    padding: 10px 20px;
+}
+button{
+    padding: 10px 20px;
+    background-color:lightcoral;
+    color:black;
+    border-radius: 1vh;
+    border: none;
+    cursor: pointer;
+}
+button:hover{
+    background:linear-gradient(blue,red)
+}
